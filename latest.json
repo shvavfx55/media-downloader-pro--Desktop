@@ -1,7 +1,12 @@
 {
-  "version": "2.1.4",
-  "downloadUrlWin": "https://github.com/shvavfx55/media-downloader-pro--Desktop/releases/download/v2.1.4/MediaDownloaderPro-Setup-2.1.4.exe",
-  "downloadUrlMsi": "https://github.com/shvavfx55/media-downloader-pro--Desktop/releases/download/v2.1.4/MediaDownloaderPro-Setup-2.1.4.msi",
+  "version": "2.1.10",
+  "downloadUrlWin": "https://github.com/shvavfx55/media-downloader-pro--Desktop/releases/download/V2.1.10/MediaDownloaderPro-Setup-2.1.10.msi",
+  "downloadUrlMsi": "https://github.com/shvavfx55/media-downloader-pro--Desktop/releases/download/V2.1.10/MediaDownloaderPro-Setup-2.1.10.msi",
+  "sha256Win": "abee51b827f5edd1860ad78242dff66ae6ab5ea09000516f08441ee6f4f94a04",
+  "sha256Msi": "abee51b827f5edd1860ad78242dff66ae6ab5ea09000516f08441ee6f4f94a04",
+  "sizeWin": 262045696,
+  "sizeMsi": 262045696,
   "tutorialUrl": "https://youtu.be/FUJ9qiIsVos",
-  "notes": "Media Downloader Pro Desktop 2.0.9\n\n• Fixed: \"Unable to write ... try running as administrator\" when updating yt-dlp on a Program Files install — updates now fall back to a user-writable folder automatically, no admin needed\n• Added a live progress bar for yt-dlp updates (Settings → Binaries)"
+  "publishedAt": "2026-12-01T15:50:06.2459913Z",
+  "notes": "Faster YouTube 1440p and 4K MP4 downloads using parallel HTTP ranges. Adds transfer speed and timing to Logs, retries interrupted ranges, and retains the existing downloader as a fallback. Automatic H.264/AAC editing conversion continues to use the chosen preset."
 }
